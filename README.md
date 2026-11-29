@@ -66,6 +66,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) is an open standar
 
 ## Email & CRM
 
+- 🌍🏢 **[FairValid](https://fairvalid.com/help/mcp)** — Hosted MCP server for email verification, FairMatch work-contact discovery and credit balance checks with a FairValid account.
 - 🌍🏢 **[HubSpot (mcp-server)](https://github.com/HubSpot/mcp-server)** — Official HubSpot server: contacts, deals, companies, tickets and engagements for marketing & sales agents.
 
 ## Content, CMS & Design
