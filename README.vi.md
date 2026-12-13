@@ -67,6 +67,7 @@
 ## Email & CRM
 
 - 🌍🏢 **[HubSpot (mcp-server)](https://github.com/HubSpot/mcp-server)** — Server chính chủ HubSpot: contact, deal, company, ticket và engagement cho agent marketing & sales.
+- 🌍🏢 **[Lead Scorer MCP](https://lead-scorer.com/docs/mcp)** — Theo dõi bài đăng và bình luận, lên lịch nội dung LinkedIn đã được duyệt, đánh giá khách hàng tiềm năng theo từng sản phẩm và theo dõi cơ hội bán hàng qua máy chủ MCP từ xa dùng OAuth.
 
 ## Nội dung, CMS & Thiết kế
 
