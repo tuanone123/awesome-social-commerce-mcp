@@ -67,6 +67,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) is an open standar
 ## Email & CRM
 
 - 🌍🏢 **[HubSpot (mcp-server)](https://github.com/HubSpot/mcp-server)** — Official HubSpot server: contacts, deals, companies, tickets and engagements for marketing & sales agents.
+- 🌍🏢 **[Lead Scorer MCP](https://lead-scorer.com/docs/mcp)** — Monitor posts and comments, schedule approved LinkedIn content, qualify leads by offer, and track sales opportunities through a hosted MCP connection with OAuth.
 
 ## Content, CMS & Design
 
