@@ -78,6 +78,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) is an open standar
 - 🌍🏢 **[Bright Data](https://github.com/brightdata/brightdata-mcp)** — Web search + structured extraction from Instagram, TikTok, YouTube, X, Reddit, Facebook and more (69 tools).
 - 🌍🏢 **[Apify (apify-mcp-server)](https://github.com/apify/apify-mcp-server)** — Run 5,000+ Apify Actors to scrape social platforms, marketplaces and the open web.
 - 🌍🏢 **[Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server)** — Turn any website into clean, LLM-ready markdown for research and content workflows.
+- 🏢💻 **[SerpMCP](https://github.com/AceDataCloud/SerpMCP)** — Searches Google for local businesses by query and market for location research, using a metered API.
 
 ---
 

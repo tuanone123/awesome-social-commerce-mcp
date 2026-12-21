@@ -78,6 +78,7 @@
 - 🌍🏢 **[Bright Data](https://github.com/brightdata/brightdata-mcp)** — Tìm kiếm web + trích xuất dữ liệu có cấu trúc từ Instagram, TikTok, YouTube, X, Reddit, Facebook… (69 tool).
 - 🌍🏢 **[Apify (apify-mcp-server)](https://github.com/apify/apify-mcp-server)** — Chạy 5.000+ Apify Actor để thu thập dữ liệu mạng xã hội, sàn TMĐT và web mở.
 - 🌍🏢 **[Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server)** — Biến mọi website thành markdown sạch, sẵn sàng cho LLM dùng để nghiên cứu & làm nội dung.
+- 🏢💻 **[SerpMCP](https://github.com/AceDataCloud/SerpMCP)** — Tìm doanh nghiệp địa phương trên Google theo truy vấn và quốc gia để khảo sát thị trường, qua API tính phí theo mức sử dụng.
 
 ---
 
