@@ -63,6 +63,7 @@
 - 👥💻 **[Reddit (mcp-reddit)](https://github.com/adhikasp/mcp-reddit)** — Lấy và phân tích bài viết, bình luận, thread nổi trên Reddit.
 - 👥💻 **[Gmail (Gmail-MCP-Server)](https://github.com/GongRzhe/Gmail-MCP-Server)** — Gửi, tìm, đọc và quản lý Gmail cho quy trình outreach & hỗ trợ.
 - 🏢 **[Server tham chiếu (modelcontextprotocol/servers)](https://github.com/modelcontextprotocol/servers)** — Bản tham chiếu chính thức, nền tảng tốt để tự dựng connector mạng xã hội.
+- 🌍🏢 **[TokPortal](https://github.com/tokportal/tokportal-mcp)** &mdash; Lên lịch đăng bài và theo dõi kết quả trên các tài khoản TikTok và Instagram do người quản lý trực tiếp vận hành.
 
 ## Email & CRM
 
