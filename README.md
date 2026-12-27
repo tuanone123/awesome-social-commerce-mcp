@@ -60,6 +60,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io) is an open standar
 
 ## Social Media & Messaging
 
+- 🌍🏢 **[Sofia](https://github.com/badjilounes/sofia-mcp)** — Draft, schedule and publish social posts on Instagram, Facebook, X and LinkedIn.
 - 👥💻 **[Reddit (mcp-reddit)](https://github.com/adhikasp/mcp-reddit)** — Fetch and analyze Reddit posts, comments and hot threads.
 - 👥💻 **[Gmail (Gmail-MCP-Server)](https://github.com/GongRzhe/Gmail-MCP-Server)** — Send, search, read and manage Gmail for outreach and support workflows.
 - 🏢 **[Reference servers (modelcontextprotocol/servers)](https://github.com/modelcontextprotocol/servers)** — The official reference implementations, a good base for building social connectors.
