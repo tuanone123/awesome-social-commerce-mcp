@@ -67,6 +67,7 @@
 ## Email & CRM
 
 - 🌍🏢 **[HubSpot (mcp-server)](https://github.com/HubSpot/mcp-server)** — Server chính chủ HubSpot: contact, deal, company, ticket và engagement cho agent marketing & sales.
+- 🌍🏢 **[Leadsets](https://github.com/leadsets/leadsets-mcp)** — Tìm kiếm người liên hệ và doanh nghiệp B2B, làm giàu dữ liệu liên hệ và xác minh email công việc.
 
 ## Nội dung, CMS & Thiết kế
 
