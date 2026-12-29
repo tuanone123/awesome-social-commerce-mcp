@@ -67,6 +67,7 @@
 ## Email & CRM
 
 - 🌍🏢 **[HubSpot (mcp-server)](https://github.com/HubSpot/mcp-server)** — Server chính chủ HubSpot: contact, deal, company, ticket và engagement cho agent marketing & sales.
+- 🌍🏢 **[LinkedCamp MCP](https://github.com/LinkedCamp/linkedcamp-mcp)** — Chạy các chiến dịch tiếp cận khách hàng qua LinkedIn và email, đồng thời quản lý khách hàng tiềm năng, phản hồi và báo cáo với 133 công cụ.
 
 ## Nội dung, CMS & Thiết kế
 
